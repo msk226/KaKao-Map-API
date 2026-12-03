@@ -42,3 +42,5 @@ GET /search?keyword=YES24 LIVE HALL&category_group_code=SW8
 kakao:
   rest-api-key: ${KAKAO_REST_API_KEY}
 ```
+
+<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/KaKao-Map-API.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/KaKao-Map-API/)</p>
